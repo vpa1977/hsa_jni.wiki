@@ -2,6 +2,10 @@ Welcome to the hsa_jni wiki!
 Notes:
 workgroup_reduce_xxx - opencl 2.0 driver - implementation is horrible. 
 Do not use. 
-NB. check other wg functions. 
+NB. check other wg functions. same.
 
-double atomics not supported - use cas barriers. 
+https://github.com/ekondis/cl2-reduce-bench
+
+
+double atomics not supported - use cas barriers. Surprisingly fast. 
+
